@@ -244,7 +244,7 @@ Call duration is a characteristic of the outcome, and should not be used as a ta
 
 **Power BI Dashboard**
 
-
+![Marketing Funnel Dashboard](FUTURE_DS_03_Dashboard.png)
 
 To visualise these an interactive dashboard was developed:
 
